@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register | Contoso Secure Bank</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="auth-page">
+<main class="auth-card">
+  <div class="brand">Contoso Secure Bank</div>
+  <p class="eyebrow">CUSTOMER ONBOARDING</p>
+  <h1>Create your account</h1>
+  <div id="message" class="message hidden"></div>
+  <form id="registerForm">
+    <label>Full name
+      <input id="fullName" maxlength="120" autocomplete="name" required>
+    </label>
+    <label>Email
+      <input id="email" type="email" maxlength="190" autocomplete="email" required>
+    </label>
+    <label>Password
+      <input id="password" type="password" minlength="10" maxlength="72" autocomplete="new-password" required>
+    </label>
+    <small>Use uppercase, lowercase, number, and special character.</small>
+    <button type="submit">Create account</button>
+  </form>
+  <p class="auth-link">Already registered? <a href="/login.html">Sign in</a></p>
+</main>
+<script src="/js/auth.js" defer></script>
+</body>
+</html>
